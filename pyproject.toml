@@ -1,0 +1,27 @@
+[project]
+name = "e3-mcp"
+version = "0.1.0"
+description = "Servidor MCP para o Elipse E3: leitura ao vivo via E3DataAccess e análise offline do projeto"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=2.3,<3",
+    "comtypes>=1.5",
+    "olefile>=0.47",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+e3-mcp = "e3_mcp.server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

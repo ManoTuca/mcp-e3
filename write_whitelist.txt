@@ -1,0 +1,7 @@
+# Paths do E3 liberados para escrita pela ferramenta e3_write (um por linha).
+# Vazio = escrita desligada e conexão aberta em modo SOMENTE LEITURA.
+# Comparação sem diferenciar maiúsculas. Alterações só valem após reiniciar o servidor MCP.
+# Nenhuma ferramenta MCP edita este arquivo: só uma pessoa pode liberar um path.
+#
+# Exemplo (NÃO descomente sem avaliar o impacto em produção):
+# CAG_DADOS.PAINEIS.[PR-CAG01].SetPoint.Value

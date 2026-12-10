@@ -1,0 +1,9 @@
+# Copie para config.toml para mudar os padrões. Variáveis de ambiente (E3_SERVER etc.) têm precedência.
+[e3]
+server = "192.0.2.10"            # E3_SERVER — vários servidores separados por vírgula (hot-standby)
+connection_timeout_ms = 10000     # E3_CONNECTION_TIMEOUT_MS
+max_paths_per_read = 50           # E3_MAX_PATHS_PER_READ
+backup_dir = 'C:\caminho\do\backup\SCADA'   # E3_BACKUP_DIR
+# whitelist_file = 'C:\...\write_whitelist.txt'   # E3_WRITE_WHITELIST
+# audit_log = 'C:\...\logs\writes.jsonl'          # E3_AUDIT_LOG
+# data_dir = '%LOCALAPPDATA%\e3_mcp'   # E3_MCP_DATA_DIR (índice + credencial)
